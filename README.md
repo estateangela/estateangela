@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=F72585&center=true&vCenter=true&width=650&lines=%E2%9A%A1%20SYSTEM%20ONLINE;QA%20Automation%20Engineer;Crypto%20exchange%20QA;CI%2FCD%2C%20staged%20and%20gated;Tools%2C%20shipped" alt="banner"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=F72585&center=true&vCenter=true&width=650&lines=%E2%9A%A1%20SYSTEM%20ONLINE;QA%20Automation%20Engineer;Crypto%20exchange%20QA;CI%2FCD%2C%20staged%20and%20gated;Rust%20%C2%B7%20npm%20%C2%B7%20Go%2C%20one%20core;Tools%2C%20shipped" alt="banner"/>
 
 [![rn-route-audit](https://img.shields.io/badge/Marketplace-rn--route--audit-blue?style=flat-square&logo=github)](https://github.com/marketplace/actions/react-navigation-route-audit)
 [![i18n-key-audit](https://img.shields.io/badge/Marketplace-i18n--key--audit-7952b3?style=flat-square&logo=github)](https://github.com/marketplace/actions/i18n-key-audit)
 [![deploy-and-verify](https://img.shields.io/badge/Marketplace-deploy--and--verify-2ea44f?style=flat-square&logo=github)](https://github.com/marketplace/actions/deploy-and-verify)
+[![onchain-qa](https://img.shields.io/npm/v/onchain-qa?style=flat-square&logo=npm&label=npm%20onchain-qa&color=CB3837)](https://www.npmjs.com/package/onchain-qa)
 [![Portfolio](https://img.shields.io/badge/Portfolio-estateangela.github.io-F72585?style=flat-square&logo=githubpages&logoColor=white)](https://estateangela.github.io/portfolio/)
 [![Email](https://img.shields.io/badge/Email-estateangela%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:estateangela@gmail.com)
 
@@ -19,14 +20,17 @@ QA automation engineer by day — I turn flaky manual checks into fast, repeatab
 ```text
 TESTING/QA  ▸ Robot Framework · Behave(BDD) · pytest · Appium/Selenium · Allure
 DATABASE    ▸ PostgreSQL · SQL · test data setup & teardown
-BACKEND     ▸ Go · Python · httpx · REST · Supabase
-CI/CD       ▸ GitHub Actions · Docker · GHCR · Render · Neon · release-please · Dependabot
+BACKEND     ▸ Go · Python · Rust · httpx · REST · Supabase
+CI/CD       ▸ GitHub Actions · Docker · GHCR · Render · Neon · release-please · Dependabot · npm provenance · WASM builds
 DATA/ML     ▸ pandas · scikit-learn · XGBoost
 DOMAIN      ▸ crypto exchange — custody, deposits/withdrawals, KYC, Travel Rule
 WORKING     ▸ spec review · cross-team QA ↔ design ↔ backend · release sign-off
 ```
 
 ### 🤖 `> projects`
+- 🔗 **[onchain-qa](https://github.com/Jest-Test-Team/onchain-qa)** — on [npm](https://www.npmjs.com/package/onchain-qa) · [crates.io](https://crates.io/crates/onchain-qa) · [Go](https://pkg.go.dev/github.com/Jest-Test-Team/onchain-qa/go)
+  <br><sub>KYT tools gate real money, yet they're black boxes, so they have to be tested from outside with inputs whose right answers are known in advance. This CLI generates those inputs (bad checksums, wrong prefixes, EVM-format addresses), checks exported ledgers' running balances, and ships a 13-case KYT test oracle. One Rust core compiled to WASM, published as a Rust crate, an npm package and a Go module with byte-identical output. Method and findings: [onchain-analytics-qa-kit](https://github.com/estateangela/onchain-analytics-qa-kit).</sub>
+
 - 🛡️ **[geo-velocity-guard](https://github.com/estateangela/geo-velocity-guard)** — [live demo](https://geo-velocity-guard.onrender.com)
   <br><sub>A Go risk rule (3 countries in 12h → gray list) wrapped in the pipeline I'd want around it in production: race-checked unit tests, row-locking tests against real Postgres, a container smoke test, then one image promoted from staging to production behind a manual approval. Real deploys caught what tests couldn't — on two hosting platforms every user resolved to the proxy's IP, so the rule could never fire.</sub>
 
